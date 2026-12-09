@@ -1,0 +1,20 @@
+/* Paid item editor: video list (0.4.0) */
+.egydevinfo-pc-vlist { display: grid; gap: 10px; margin: 8px 0 4px; }
+.egydevinfo-pc-vrow { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 10px; align-items: start; padding: 10px; border: 1px solid #dcdcde; border-radius: 8px; background: #fff; }
+.egydevinfo-pc-vrow__n { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #f0f0f1; font-weight: 600; font-size: 13px; }
+.egydevinfo-pc-vrow__fields { display: grid; gap: 8px; min-width: 0; }
+.egydevinfo-pc-vrow__link { display: flex; gap: 8px; align-items: center; }
+.egydevinfo-pc-vrow__link input { flex: 1 1 auto; min-width: 0; }
+.egydevinfo-pc-vrow__ctl { display: flex; gap: 4px; }
+.egydevinfo-pc-vrow__ctl .button { min-width: 32px; padding: 0 8px; }
+@media (max-width: 600px) {
+	.egydevinfo-pc-vrow { grid-template-columns: 28px minmax(0, 1fr); }
+	.egydevinfo-pc-vrow__ctl { grid-column: 2; }
+	.egydevinfo-pc-vrow__link { flex-wrap: wrap; }
+}
+.egydevinfo-pc-vrow__link select { max-width: 200px; }
+.egydevinfo-pc-videos .notice.inline { margin: 8px 0; }
+.egydevinfo-pc-status { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.egydevinfo-pc-status progress { width: 220px; max-width: 100%; height: 14px; }
+.egydevinfo-pc-status.is-ok { color: #1a7f37; font-weight: 600; }
+.egydevinfo-pc-status.is-error { color: #b32d2e; font-weight: 600; }
